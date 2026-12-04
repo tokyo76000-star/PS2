@@ -275,7 +275,7 @@ gui_strings:
 - label: RESET
   string: 重置
 - label: USE_GENERIC
-  string: 使用实体记忆卡
+  string: 使用虚拟记忆卡
 - label: VMC_SCREEN
   string: 设置虚拟记忆卡
 - label: VMC_NAME
